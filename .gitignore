@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+.swiftpm/
+xcuserdata/
+*.wav
+.mlx_cache/
